@@ -4,7 +4,7 @@
 
 ![Inbox with seeded requests, priorities and SLA status](docs/screenshots/01-inbox.png)
 
-Built for a collections/lending operations team. Standard-library Python 3.9+, no dependencies, no network unless you opt in to the LLM assist. **Graders: start with [SUBMISSION.md](SUBMISSION.md)**. It has the requirements traceability table, the scenario walkthroughs and an honest real-vs-simulated breakdown. Demo video: [docs/demo/walkthrough.mp4](docs/demo/walkthrough.mp4).
+Built for a collections/lending operations team. Standard-library Python 3.9+, no dependencies, no network unless you opt in to the LLM assist. **Graders: start with [SUBMISSION.md](SUBMISSION.md)**. It has the requirements traceability table, the scenario walkthroughs and an honest real-vs-simulated breakdown. Demo video: [docs/demo/walkthrough.mp4](Demo_Video/walkthrough.mp4).
 
 ## Quick start
 
