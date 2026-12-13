@@ -1,0 +1,144 @@
+1
+00:00:00,548 --> 00:00:04,550
+Autonomous Engineering Desk: an AI teammate that turns requests into verified, approved changes.
+
+2
+00:00:04,555 --> 00:00:09,498
+A fresh desk starts empty. Let's load some demo data.
+
+3
+00:00:09,510 --> 00:00:14,052
+A busy inbox: every request has a priority and an SLA clock.
+
+4
+00:00:14,055 --> 00:00:17,892
+Filter chips narrow the queue, e.g. P1 only.
+
+5
+00:00:17,910 --> 00:00:21,868
+Keyboard first: j / k move through requests.
+
+6
+00:00:21,869 --> 00:00:26,464
+⌘K opens the command palette. Run the Dashboard bug scenario.
+
+7
+00:00:26,466 --> 00:00:36,472
+Now as Alex, the requester, let's report the problem ourselves.
+
+8
+00:00:36,474 --> 00:00:43,320
+The desk only asks what the context can't answer.
+
+9
+00:00:43,321 --> 00:00:49,551
+Second question: which screen and who uses it.
+
+10
+00:00:49,552 --> 00:00:53,887
+Requirements are clear. The request is ready for engineering.
+
+11
+00:00:53,888 --> 00:00:58,487
+Sam, the engineer, starts the investigation.
+
+12
+00:00:58,488 --> 00:01:02,498
+A plan checklist and a timeline of every step the agent took.
+
+13
+00:01:02,499 --> 00:01:06,752
+Ranked hypotheses with confidence. Only one is confirmed by evidence.
+
+14
+00:01:06,754 --> 00:01:11,836
+Click a citation to jump to the exact evidence behind it.
+
+15
+00:01:11,837 --> 00:01:16,317
+The proposed patch, with line numbers and a fingerprint.
+
+16
+00:01:16,319 --> 00:01:21,503
+Press s or click Split for a side-by-side view.
+
+17
+00:01:21,505 --> 00:01:25,713
+The reproduction test fails before the patch. That's expected and proves the bug.
+
+18
+00:01:25,715 --> 00:01:30,321
+The engineer can't approve their own change. It's waiting on an Approver.
+
+19
+00:01:30,322 --> 00:01:33,784
+Jordan, the approver, reviews it.
+
+20
+00:01:33,786 --> 00:01:40,589
+Approval binds to this exact patch fingerprint and expires.
+
+21
+00:01:40,590 --> 00:01:46,950
+Back to Sam: apply the approved patch in a sandbox and run the tests.
+
+22
+00:01:46,952 --> 00:01:51,818
+After the patch, every test passes.
+
+23
+00:01:51,819 --> 00:01:55,651
+Only the original requester can confirm the outcome.
+
+24
+00:01:55,653 --> 00:01:59,801
+Closed. Every stage of the lifecycle is complete.
+
+25
+00:01:59,803 --> 00:02:04,783
+The Activity tab is the full audit trail: who did what, and when.
+
+26
+00:02:04,785 --> 00:02:09,551
+Not every request needs code. This one is intended behaviour.
+
+27
+00:02:09,552 --> 00:02:16,316
+Policy CP-12 is cited as evidence. Resolved with no change and no bypass.
+
+28
+00:02:16,318 --> 00:02:21,583
+Feature requests become a PRD, shown as a readable document.
+
+29
+00:02:21,585 --> 00:02:36,395
+Conflicting requirements block the work until the owner decides.
+
+30
+00:02:36,397 --> 00:02:41,483
+The new PRD carries the owner's decision as a linked constraint.
+
+31
+00:02:41,486 --> 00:02:46,165
+When a patch fails its tests, the desk escalates honestly.
+
+32
+00:02:46,167 --> 00:02:51,687
+The failing test output is shown, nothing is hidden or retried silently.
+
+33
+00:02:51,691 --> 00:02:57,187
+Metrics: automation rate, SLA attainment and more, with charts.
+
+34
+00:02:57,189 --> 00:03:03,622
+The audit log is a hash chain, verified end to end.
+
+35
+00:03:03,623 --> 00:03:06,185
+Dark mode included.
+
+36
+00:03:06,187 --> 00:03:10,688
+Nothing merges or reaches production without the right person. Every step is evidence.
+

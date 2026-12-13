@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autonomous-engineering-desk"
+version = "0.3.0"
+description = "Event-sourced workflow engine that turns vague requests into verified, approved outcomes."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff>=0.5"]
+
+[project.scripts]
+desk = "desk.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["desk*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+extend-exclude = ["_legacy", "target_app"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E731", "SIM105"]
+
+[tool.ruff.lint.per-file-ignores]
+# Inline JavaScript snippets passed to Playwright's page.evaluate() can't be wrapped sensibly.
+"tests/e2e/*" = ["E501"]

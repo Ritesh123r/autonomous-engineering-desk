@@ -1,0 +1,101 @@
+/* Design tokens. See docs/RESEARCH.md "UI/UX spec → Design tokens".
+   Red = brand / primary action / focus / critical. Yellow = attention highlights only. */
+:root {
+  color-scheme: light;
+  --bg: #FAFAF7;
+  --surface: #FFFFFF;
+  --surface-2: #F4F3EE;
+  --surface-3: #ECEAE3;
+  --border: #E6E3DA;
+  --border-strong: #D3CFC2;
+  --text: #1C1A16;
+  --text-muted: #6B665A;
+  --text-subtle: #8A8576;
+
+  --red: #C8102E;
+  --red-hover: #A50D26;
+  --red-text: #A50D26;
+  --on-red: #FFFFFF;
+  --red-tint: #FDECEE;
+  --red-tint-strong: #F7C6CE;
+
+  --yellow: #FFC933;
+  --yellow-tint: #FFF6D6;
+  --yellow-border: #F2DC8C;
+  --amber-text: #7A5600;
+
+  --green-text: #17714F;
+  --green: #1F8A5F;
+  --green-tint: #E8F5EE;
+
+  --blue-text: #2F55B8;
+
+  --add-bg: #E6F4EA;
+  --add-strong: #C3E6CD;
+  --add-gutter: #D2ECD9;
+  --del-bg: #FDECEE;
+  --del-strong: #F7C6CE;
+  --del-gutter: #F9D9DE;
+
+  --role-requester: #2F5BD3;
+  --role-engineer: #6741D9;
+  --role-approver: #0F766E;
+  --role-owner: #9A5B00;
+
+  --focus: 0 0 0 2px var(--surface), 0 0 0 4px var(--red);
+
+  --sh-1: 0 1px 2px rgba(28,26,22,.06);
+  --sh-2: 0 4px 12px rgba(28,26,22,.08), 0 1px 3px rgba(28,26,22,.06);
+  --sh-3: 0 16px 48px rgba(28,26,22,.18), 0 2px 8px rgba(28,26,22,.08);
+  --scrim: rgba(28,26,22,.32);
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px; --s-6: 24px; --s-8: 32px; --s-10: 40px; --s-12: 48px;
+  --r-sm: 4px; --r-md: 6px; --r-lg: 10px; --r-xl: 14px; --r-full: 999px;
+
+  --d-fast: 120ms; --d-base: 180ms; --d-slow: 260ms;
+  --ease-in: cubic-bezier(.2,.8,.2,1);
+  --ease-out: cubic-bezier(.4,0,1,1);
+}
+
+/* Dark theme: warm charcoal. Applied by system preference unless the user forced light. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #121110; --surface: #1A1917; --surface-2: #23211E; --surface-3: #2C2A26;
+    --border: #2E2B27; --border-strong: #3D3934;
+    --text: #F2EFE8; --text-muted: #A8A294; --text-subtle: #8C8678;
+    --red: #FF5A64; --red-hover: #FF7B83; --red-text: #FF7B83; --on-red: #121110;
+    --red-tint: #3A1A1E; --red-tint-strong: #5A2228;
+    --yellow: #FFD24D; --yellow-tint: #2E2610; --yellow-border: #4D3F14; --amber-text: #FFD24D;
+    --green-text: #4CC38A; --green: #4CC38A; --green-tint: #12261B;
+    --blue-text: #8AA8FF;
+    --add-bg: #12261B; --add-strong: #1D4430; --add-gutter: #173222;
+    --del-bg: #2B1416; --del-strong: #4E1F24; --del-gutter: #3A191C;
+    --role-requester: #4F74E0; --role-engineer: #7D5BE6; --role-approver: #13897F; --role-owner: #B06D0A;
+    --sh-1: 0 1px 2px rgba(0,0,0,.4), inset 0 0 0 1px rgba(255,255,255,.02);
+    --sh-2: 0 4px 12px rgba(0,0,0,.5), inset 0 0 0 1px rgba(255,255,255,.04);
+    --sh-3: 0 16px 48px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,255,255,.05);
+    --scrim: rgba(0,0,0,.55);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121110; --surface: #1A1917; --surface-2: #23211E; --surface-3: #2C2A26;
+  --border: #2E2B27; --border-strong: #3D3934;
+  --text: #F2EFE8; --text-muted: #A8A294; --text-subtle: #8C8678;
+  --red: #FF5A64; --red-hover: #FF7B83; --red-text: #FF7B83; --on-red: #121110;
+  --red-tint: #3A1A1E; --red-tint-strong: #5A2228;
+  --yellow: #FFD24D; --yellow-tint: #2E2610; --yellow-border: #4D3F14; --amber-text: #FFD24D;
+  --green-text: #4CC38A; --green: #4CC38A; --green-tint: #12261B;
+  --blue-text: #8AA8FF;
+  --add-bg: #12261B; --add-strong: #1D4430; --add-gutter: #173222;
+  --del-bg: #2B1416; --del-strong: #4E1F24; --del-gutter: #3A191C;
+  --role-requester: #4F74E0; --role-engineer: #7D5BE6; --role-approver: #13897F; --role-owner: #B06D0A;
+  --sh-1: 0 1px 2px rgba(0,0,0,.4), inset 0 0 0 1px rgba(255,255,255,.02);
+  --sh-2: 0 4px 12px rgba(0,0,0,.5), inset 0 0 0 1px rgba(255,255,255,.04);
+  --sh-3: 0 16px 48px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,255,255,.05);
+  --scrim: rgba(0,0,0,.55);
+}

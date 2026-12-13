@@ -1,0 +1,6 @@
+2026-12-01T09:02:11Z INFO  api request GET /dashboard/collections user=supervisor.42
+2026-12-01T09:02:11Z WARN  dashboard collection_total recomputed portfolio=ALL rows=60 status_filter=none
+2026-12-01T09:15:40Z INFO  dialer call attempt account=A-1017 local_time=18:42 allowed=true
+2026-12-01T19:03:02Z INFO  dialer call attempt account=A-1022 local_time=19:03 allowed=false reason=calling_window
+2026-12-02T09:01:57Z WARN  dashboard collection_total recomputed portfolio=north rows=21 status_filter=none
+2026-12-02T10:44:09Z ERROR reports supervisor export mismatch: dashboard total differs from finance ledger (active only)

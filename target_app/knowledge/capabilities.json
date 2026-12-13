@@ -1,0 +1,4 @@
+{"agent_workspace": {
+  "has": ["case search", "free-text notes", "payment history view", "manual disposition codes"],
+  "lacks": ["conversation summarisation", "case prioritisation", "next-best-action suggestions"],
+  "metrics_available": ["average handling time", "QA score", "promise-to-pay rate"]}}
